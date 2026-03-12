@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Livraria Online</title>
+    <link rei="icon" href="IMG/Icone-livros-Png-1024x1024.png" type="image/x-icon"/>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            background-color: wheat;
+            color: darkslateblue;
+        }
+        header{
+            background-color: brown;
+            color: aliceblue;
+            padding: 20px;
+            text-align: center;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+        }
+        header img{
+            width: 50px;
+            height: 50px;
+        }
+        /*Menu de Navegação*/
+        nav{
+            background-color: burlywood;
+        }
+        nav ul{
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+        nav ul li{
+            margin: 0 15px;
+        }
+        nav ul li a{
+            color: aliceblue;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 10px;
+            display: block;
+        }
+        nav ul li a:hover{
+            background-color: chocolate;
+            border-radius: 5px;
+        }
+
+        /*Container Principal*/
+        .container{
+            max-width: 100%;
+            margin: auto;
+            padding: 20px;
+        }
+        .conteudo{
+            margin-bottom: 40px;
+        }
+
+        h2{
+            color: blue;
+        }
+        .estilo img{
+            max-width: 200px;
+            display: block;
+            margin: 20px;
+        }
+        footer{
+            background-color: brown;
+            color: aliceblue;
+            padding: 15px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="IMG/Icone-livros-Png-1024x1024.png" alt="logo da Livraria">
+        <div>
+            <h1>Livraria Online</h1>
+            <p>Os melhores livros a um clique de você!</p>
+        </div>
+    </header>
+    <!--Menu de interação-->
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="catalogo.html">Catalogo</a></li>
+            <li><a href="promoções.html">Promoções</a></li>
+            <li><a href="contato.html">Contato</a></li>
+        </ul>
+    </nav>
+    <div class container>
+    <div class conteudo>
+        <h2>Bem Vindo!</h2>
+        <p>Aqui você encontra romances, ficção cientifica, fantasia e muito mais.</p>
+        <img src="IMG/10-livros-sobre-inovacao-para-ler-em-2022-1200x720.jpeg" alt="Pilha de livros coloridos" class="estilo" widght="300px" height="380px">
+    </div>
+    </div>
+    <footer>
+        <p>2025 Livraria Online. Todos direitos reservados.</p>
+    </footer>
+</body>
+</html>
